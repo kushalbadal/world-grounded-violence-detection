@@ -1,0 +1,11 @@
+# Analysis environment. The GVHMR environment is installed separately,
+# see the GVHMR repository and the Installation section of the README.
+numpy>=1.23
+scipy>=1.10
+torch>=2.0
+torchvision>=0.15
+opencv-python>=4.7
+scikit-learn>=1.2
+matplotlib>=3.6
+statsmodels>=0.14      # Wilson confidence intervals in the analysis
+cairosvg>=2.7          # figures/make_diagrams.py renders SVG to PDF
