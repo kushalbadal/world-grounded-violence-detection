@@ -3,11 +3,19 @@
 Metric 3D human motion for violence detection.
 
 Official code for the paper *Learning Violence Dynamics in World Coordinates:
-Metric 3D Human Motion for Violence Detection*, accepted at the **IEEE
-International Conference on Tools with Artificial Intelligence (ICTAI) 2026**.
+Metric 3D Human Motion for Violence Detection*, published in the proceedings of
+the **IEEE International Conference on Tools with Artificial Intelligence
+(ICTAI) 2026**, pp. 1254–1262.
+[Read the paper on IEEE Xplore](https://doi.org/10.1109/ictai70596.2026.00177)
 
 Kushal Badal, Md Tasnim Alam, Xiaohong Yuan, Kaushik Roy
 Department of Computer Science, North Carolina Agricultural and Technical State University
+
+[![Demo: a fight clip on the left, both people recovered as 3D bodies in the middle, and distance and wrist speed on the right](docs/demo_3d.gif)](docs/demo_3d.mp4)
+
+*A fight clip from RWF-2000 that was held out from training, shown at half speed. Left: the input
+video. Middle: both people recovered in 3D on a 0.5 m grid. Right: distance and wrist speed.
+Faces are blurred. [Full-quality video](docs/demo_3d.mp4)*
 
 ---
 
@@ -222,7 +230,9 @@ across demographic groups is necessary before any deployment.
                Roy, Kaushik},
   booktitle = {IEEE International Conference on Tools with Artificial
                Intelligence (ICTAI)},
-  year      = {2026}
+  pages     = {1254--1262},
+  year      = {2026},
+  doi       = {10.1109/ictai70596.2026.00177}
 }
 ```
 
@@ -236,7 +246,9 @@ This work builds on the image-plane system described in:
                Yuan, Xiaohong and Roy, Kaushik},
   booktitle = {IEEE International Conference on Machine Learning and
                Applications (ICMLA)},
-  year      = {2025}
+  pages     = {615--622},
+  year      = {2025},
+  doi       = {10.1109/icmla66185.2025.00090}
 }
 ```
 
