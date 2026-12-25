@@ -35,3 +35,6 @@ venv/
 .DS_Store
 .vscode/
 .idea/
+
+# Published demo (faces blurred)
+!docs/demo_3d.mp4
